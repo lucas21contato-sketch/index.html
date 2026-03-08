@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Mapa de Entregas Verde Ville</title>
+<style>
+body{
+font-family: Arial;
+background:#f4f4f4;
+text-align:center;
+padding:20px;
+}
+
+h1{
+color:#2c3e50;
+}
+
+.container{
+max-width:700px;
+margin:auto;
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+button{
+display:block;
+width:100%;
+padding:15px;
+margin:8px 0;
+font-size:16px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+}
+
+.vv1{
+background:#e74c3c;
+color:white;
+}
+
+.vv2{
+background:#f1c40f;
+color:black;
+}
+
+img{
+width:100%;
+border-radius:10px;
+margin-bottom:20px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Mapa de Entregas<br>Verde Ville</h1>
+
+<p>Motoboys / Entregadores<br>
+Escolha o bloco para abrir a rota.</p>
+
+<img src="MAPA.jpg">
+
+<h2>Verde Ville 1</h2>
+
+<button class="vv1"
+onclick="window.open('https://www.google.com/maps?q=-12.714287,-38.313799')">
+Verde Ville 1 - Bloco 1
+</button>
+
+<button class="vv1"
+onclick="window.open('https://www.google.com/maps?q=-12.713324,-38.312955')">
+Verde Ville 1 - Bloco 21
+</button>
+
+<button class="vv1"
+onclick="window.open('https://www.google.com/maps?q=-12.715054,-38.311468')">
+Verde Ville 1 - Bloco 16
+</button>
+
+<h2>Verde Ville 2</h2>
+
+<button class="vv2"
+onclick="window.open('https://www.google.com/maps?q=-12.713361,-38.311637')">
+Verde Ville 2 - Bloco 7
+</button>
+
+</div>
+
+</body>
+</html>
